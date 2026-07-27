@@ -18,7 +18,6 @@ This project checks whether a username contains **only alphabetic characters (A�
 ## 🛠️ Technologies Used
 
 - **JavaScript (ES6)**
-- No HTML, CSS, or external libraries
 
 ---
 
