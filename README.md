@@ -25,7 +25,7 @@ This project checks whether a username contains **only alphabetic characters (A�
 
 📁 username-validation-js  
 └── 📄 script.js  
-
+ 
 ---
 
 ## 🚀 How It Works
